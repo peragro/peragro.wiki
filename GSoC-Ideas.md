@@ -46,3 +46,12 @@ The module responsible for project management; creation/editing of tasks;...
 * **Difficulty**: Medium 
 * **Required Skills**: Javascript, HTML/CSS, JSON, REST, Python
 * **Mentor**: Botanic, sueastside
+
+
+####Gantt chart
+* **Summary**: A Gantt chart for project's tasks
+* **Technical Details**: You will implement a Gantt chart in the DAMN UI using html and React. You'll edit or create REST apis for updating the task's dates and project scheduling.
+* **Specification**: TBD
+* **Difficulty**: Difficult 
+* **Required Skills**: Javascript, HTML/CSS, JSON, REST, Python
+* **Mentor**: Botanic, sueastside
