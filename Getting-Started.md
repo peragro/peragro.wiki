@@ -14,7 +14,7 @@ value most is motivation and willingness to learn!
 
 ###What do you need to do?                                                                                               
 The idea is that you pick a way to improve the project in some way, usually this is a feature or a collection thereof. 
-The 'ideas' listed under [GSoC-Ideas](https://github.com/peragro/peragro/wiki/GSoC-Ideas) are just a suggestion, you are also welcome to suggest your own ideas for features(the cooler the better!)
+The 'ideas' listed under [GSoC-Ideas](https://github.com/peragro/peragro/wiki/GSoC-Ideas) are just a suggestion, **you are also welcome to suggest your own ideas for features (the cooler the better!)**
 Discuss with us how you would tackle implementing said feature in a technical fashion; 
 What algorithms would you use, what 3rd party libraries would you employ, ...
 Together we would then decide upon a deliverable (what is the extend of the features you'll add) 
