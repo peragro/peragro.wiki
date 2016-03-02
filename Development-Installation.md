@@ -28,7 +28,7 @@
 	python manage.py runserver
 
 	#cd ..
-	#peragro_at-analyze /tmp/peragro peragro-test-files/
+	#pt a /tmp/peragro peragro-test-files/
 
 
 
