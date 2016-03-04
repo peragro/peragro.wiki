@@ -22,6 +22,7 @@
 	python setup.py develop
 
 	python manage.py syncdb --noinput
+        python manage.py schemamigration django_project --auto
 	python manage.py migrate --noinput
 	python manage.py createsuperuser
 
