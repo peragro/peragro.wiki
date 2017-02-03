@@ -32,3 +32,12 @@ You can follow the specific installation instructions for each module.
 * Peragro-rest: The REST-api wrapper around all of Peragro's services.
 * Peragro-UI: the UI that pull it all together.
 * Django-project: Project management with tasks, milestones, follow and activity-stream.
+
+### Development
+For development there are two options; we can provide you with a full ubuntu+Cloud9 environment with peragro pre-installed or you can install it yourself locally if you have a linux environment.
+
+####Cloud IDE
+If you have a github account already, you can head over to [Falkor](https://us2.peragro.org)
+
+####Local Install (Linux)
+Please refer to the following page [Development Installation](https://github.com/peragro/peragro/wiki/Development-Installation)
